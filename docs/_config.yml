@@ -19,3 +19,10 @@ plugins:
   - jekyll-sitemap
 permalink: /:year/:month/:day/:title/
 markdown: kramdown
+# 임시 미리보기 페이지(INKPLACE 프로토타입, docs/14aa3e5446e6a115b85513d0/)는 사이트맵에서 제외한다.
+# 주소를 아는 사람만 접근하도록 하기 위함(페이지에도 noindex 메타 태그가 있음). 사용이 끝나면 폴더와 이 블록을 함께 삭제한다.
+defaults:
+  - scope:
+      path: "14aa3e5446e6a115b85513d0"
+    values:
+      sitemap: false
